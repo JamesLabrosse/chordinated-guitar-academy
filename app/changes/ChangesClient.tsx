@@ -43,20 +43,22 @@ export function DemoVideo() {
   };
 
   return (
-    <div className="ch-video" onClick={enableSound}>
-      <video
-        ref={ref}
-        src="/changes/demo.mp4"
-        poster="/changes/poster.jpg"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="auto"
-        onError={() => setFailed(true)}
-      />
+    <div>
+      <div className="ch-video" onClick={enableSound}>
+        <video
+          ref={ref}
+          src="/changes/demo.mp4"
+          poster="/changes/poster.jpg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          onError={() => setFailed(true)}
+        />
+      </div>
       {!soundOn && (
-        <button type="button" className="ch-sound" aria-label="Play with sound">
+        <button type="button" className="ch-sound" onClick={enableSound}>
           Tap for sound
         </button>
       )}

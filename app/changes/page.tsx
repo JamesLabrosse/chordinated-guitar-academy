@@ -19,10 +19,11 @@ const css = `
 .ch-header{padding:22px 20px 0;text-align:center;color:#c9a84c;font-size:13px;letter-spacing:.16em;text-transform:uppercase;animation:chDown .7s ease both}
 .ch-hero{text-align:center;padding:34px 0 22px;animation:chUp .8s ease both}
 .ch-hero h1{font-family:'Playfair Display',serif;font-size:34px;line-height:1.18;margin:0 0 14px;color:#f7f3e8}
-.ch-sub{font-size:17px;color:#e8c97a;margin:0}
+.ch-sub{font-size:17px;color:#e8c97a;margin:0 0 8px}
+.ch-sub2{font-size:16px;line-height:1.5;color:#d8d3c6;margin:0}
 .ch-video{position:relative;width:100%;aspect-ratio:16/9;background:#000;border:2px solid #c9a84c;border-radius:10px;overflow:hidden;cursor:pointer;margin:6px 0 4px}
 .ch-video video{width:100%;height:100%;object-fit:cover;display:block}
-.ch-sound{position:absolute;right:10px;bottom:10px;background:rgba(14,14,14,.85);color:#e8c97a;border:1px solid #c9a84c;border-radius:999px;padding:8px 14px;font:500 13px 'DM Sans',sans-serif;cursor:pointer}
+.ch-sound{display:block;margin:10px auto 0;background:transparent;color:#e8c97a;border:1px solid #c9a84c;border-radius:999px;padding:8px 16px;font:500 13px 'DM Sans',sans-serif;cursor:pointer}
 .ch-cta-block{text-align:center;padding:22px 0 8px}
 .ch-cta{display:inline-block;background:linear-gradient(135deg,#c9a84c,#e8c97a);color:#0e0e0e;font:700 18px 'DM Sans',sans-serif;text-decoration:none;padding:17px 34px;border-radius:8px;width:100%;max-width:380px;box-sizing:border-box}
 .ch-micro{font-size:13px;color:#9a958a;margin:10px 0 0}
@@ -69,8 +70,9 @@ export default function ChangesPage() {
 
       <div className="ch-wrap">
         <section className="ch-hero">
-          <h1>Change chords without your hand jumping all over the neck.</h1>
-          <p className="ch-sub">Chordinated Changes: Voice Leading 101 for Guitar</p>
+          <h1>Understand how chords connect, not just where to put your fingers.</h1>
+          <p className="ch-sub">Chordinated Changes: Voice Leading 101 for Guitar.</p>
+          <p className="ch-sub2">Triads, inversions and the one rule behind every smooth chord change.</p>
         </section>
 
         <DemoVideo />
@@ -83,6 +85,7 @@ export default function ChangesPage() {
         <section className="ch-sec">
           <h2>What you will be able to do</h2>
           <ul className="ch-checks">
+            <li>Understand where every chord in a key comes from, and how they connect.</li>
             <li>Play all seven chords in a key on the top three strings.</li>
             <li>Use inversions to change chords with your hand barely moving.</li>
             <li>Play I IV V I smoothly on the low strings.</li>
