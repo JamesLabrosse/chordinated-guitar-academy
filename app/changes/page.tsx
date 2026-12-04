@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { BuyButton, DemoVideo, JamesPhoto } from './ChangesClient';
 
 // The Kit Commerce checkout link. Every buy button uses this one value.
-const CHECKOUT_URL = 'CHECKOUT_URL_HERE';
+const CHECKOUT_URL = 'https://chordinated-guitar-academy.kit.com/products/chordinated-changes';
 
 export const metadata: Metadata = {
   title: 'Chordinated Changes: Voice Leading 101 for Guitar',
