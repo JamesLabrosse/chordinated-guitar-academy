@@ -7,8 +7,8 @@ export const metadata: Metadata = {
 };
 
 const lessons = [
-  { n: 1, title: 'Triads in One Key', length: '10:40', id: 'cF_EH9Ys6S0' },
-  { n: 2, title: 'Inversions and V to I', length: '8:02', id: 'Yx64iJbObDk' },
+  { n: 1, title: 'Triads in One Key', length: '10:39', id: 'cF_EH9Ys6S0' },
+  { n: 2, title: 'Inversions and V to I', length: '8:01', id: 'Yx64iJbObDk' },
   { n: 3, title: 'I IV V I on a Second String Set', length: '13:15', id: '9Qa73Z-CN7w' },
   { n: 4, title: 'Put It in a Different Progression', length: '8:01', id: 'UEpDjALvPT8' },
 ];
@@ -112,7 +112,7 @@ export default function CoursePage() {
 
         <section className="cs-box">
           <h2>Your Academy credit</h2>
-          <p>$200 off CGA Mentorship, or $37 back on CGA Core, valid 30 days.</p>
+          <p>$200 off CGA Mentorship, or $37 back on CGA Studio, valid 30 days.</p>
           <p>
             To use it, mention it on your playing review or email{' '}
             <a className="cs-link" href={`mailto:${EMAIL}`}>

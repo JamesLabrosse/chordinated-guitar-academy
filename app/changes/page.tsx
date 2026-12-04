@@ -111,7 +111,7 @@ export default function ChangesPage() {
           </div>
           <div className="ch-bonus-item">
             <h3>Credit toward Chordinated Guitar Academy</h3>
-            <p>$200 off CGA Mentorship, or $37 back on CGA Core. Valid for 30 days.</p>
+            <p>$200 off CGA Mentorship, or $37 back on CGA Studio. Valid for 30 days.</p>
           </div>
         </section>
 
