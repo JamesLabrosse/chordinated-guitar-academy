@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 const lessons = [
   { n: 1, title: 'Triads in One Key', length: '10:39', id: 'cF_EH9Ys6S0' },
   { n: 2, title: 'Inversions and V to I', length: '8:01', id: 'Yx64iJbObDk' },
-  { n: 3, title: 'I IV V I on a Second String Set', length: '13:15', id: '9Qa73Z-CN7w' },
+  { n: 3, title: 'I IV V I on a Second String Set', length: '13:12', id: '8IdmxEBxJIg' },
   { n: 4, title: 'Put It in a Different Progression', length: '8:01', id: 'UEpDjALvPT8' },
 ];
 
